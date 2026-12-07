@@ -1,5 +1,5 @@
-
 <?php
+require __DIR__ . '/xuouox.php' ;
 $phoneDisplay = "1-844-516-9900";
 $phoneLink = "+18445169900";
 ?>
